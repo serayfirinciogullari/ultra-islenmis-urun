@@ -1,0 +1,35 @@
+{
+  "model_adi": "Rastgele Orman",
+  "test": {
+    "Doğruluk": 0.7949,
+    "Kesinlik": 0.788,
+    "Duyarlılık": 0.8382,
+    "Özgüllük": 0.7461,
+    "F1": 0.8124
+  },
+  "emin_alt": 0.25,
+  "emin_ust": 0.75,
+  "emin_pay": 0.5875,
+  "emin_dogruluk": 0.8997,
+  "kararsiz_dogruluk": 0.6456,
+  "ortanca_ultra_degil": {
+    "energy-kcal_100g": 241.0,
+    "fat_100g": 3.8,
+    "saturated-fat_100g": 0.9,
+    "carbohydrates_100g": 10.68,
+    "sugars_100g": 2.5,
+    "fiber_100g": 1.8,
+    "proteins_100g": 5.7,
+    "salt_100g": 0.25
+  },
+  "ortanca_ultra": {
+    "energy-kcal_100g": 271.0,
+    "fat_100g": 8.2,
+    "saturated-fat_100g": 2.4,
+    "carbohydrates_100g": 28.0,
+    "sugars_100g": 7.14,
+    "fiber_100g": 1.4,
+    "proteins_100g": 5.5,
+    "salt_100g": 0.64
+  }
+}

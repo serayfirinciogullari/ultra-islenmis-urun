@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#C4452D"
+backgroundColor = "#F4EFE6"
+secondaryBackgroundColor = "#EBE3D5"
+textColor = "#221E1A"
+
+[server]
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
