@@ -5,17 +5,17 @@ Give it the nutrition table on the back of a package and it predicts whether the
 > The app and the notebook are in Turkish. This README is in English.
 
 ## Why
-I cook a lot, and in the supermarket I read nutrition labels. They tell you how much sugar or salt is in a product, but nothing about how processed it is. The NOVA group is calculated from the ingredient list, which most people never read. So the question was: **how far can you get from the nutrition table alone?**
+The nutrition label tells you how much sugar or salt is in a product, but nothing about how processed it is. The NOVA group is calculated from the ingredient list, which most people never read. So the question was: **how far can you get from the nutrition table alone?**
 
 ## Results
 | | |
 |---|---|
-| Model | Random forest (compared with logistic regression and KNN, tuned with `GridSearchCV`, 5-fold stratified CV) |
+| Model | Random forest (compared with logistic regression, KNN and a decision tree, tuned with `GridSearchCV`, 5-fold stratified CV) |
 | Test accuracy | **79.5%** · F1 0.81 · recall 0.84 · specificity 0.75 |
 | When the model is confident (59% of products) | **~90% accuracy** |
 | Hardest case | NOVA 3 (cheese, bread, canned food): the difference is in the ingredient list, not the nutrition table |
 
-Adding engineered features or a more complex model did not move the score. The ceiling is in the information, not in the model. That's why the app shows a confidence level instead of a bare yes or no.
+Adding engineered features or gradient boosting did not move the score. More data helped a little: a separate experiment with a 300,000-product sample raised accuracy by about 2 points. The model still can't see the ingredient list, so the app shows a confidence level instead of a bare yes or no.
 
 ## What I was careful about
 - **Leakage.** Every column derived from the ingredient list (additive counts, ingredient tags) was removed. Even one of them alone gives a very high score, but then the model would be reading the answer key instead of the nutrition table.
