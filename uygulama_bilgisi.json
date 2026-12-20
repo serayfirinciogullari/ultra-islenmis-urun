@@ -1,5 +1,5 @@
 {
-  "model_adi": "Rastgele Orman",
+  "model_adi": "Random Forest",
   "test": {
     "Doğruluk": 0.7949,
     "Kesinlik": 0.788,
