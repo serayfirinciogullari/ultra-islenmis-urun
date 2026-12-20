@@ -50,6 +50,7 @@ def model_yukle():
 
 @st.cache_data
 def bilgileri_yukle():
+    """Model adını, test sonuçlarını ve seçilebilecek test ürünlerini dosyadan okur."""
     with open(KLASOR / "uygulama_bilgisi.json", encoding="utf-8") as f:
         bilgi = json.load(f)
     tablo = pd.read_csv(KLASOR / "test_urunleri.csv", dtype={"code": str})
